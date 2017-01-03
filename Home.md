@@ -4,15 +4,20 @@
 
 NSIT Connect app repository aims to develop an android application for the students of  NSIT(Netaji Subhas Institute ofTechnology) college. It provides students with important college related announcements, professors' directory, college landmarks, timetable etc.
 
-# Getting Started
++ **[Getting Started](#getting-started)**
++ **[Privacy Policy](#privacy-policy)**
++ **[Features](#features)**
++ **[APIs Used](#api-used)**
+
+## Getting Started
 
 This repository is developed on Visual Studio Community 2015.
 
-# Privacy Policy
+## Privacy Policy
 
 
 
-# Features
+## Features
 
 The app provides following features -
 * Home Page :  includes important college related announcements.
@@ -23,7 +28,7 @@ The app provides following features -
 * Locations : contains various landmarks of colleges, and show their locations on the map and compute estimated time to reach to those places.
 
 
-# APIs Used 
+## APIs Used 
 ### Facebook graph api
 The facebook graph api (<https://developers.facebook.com/docs/graph-api/using-graph-api/v2.4>) is used to fetch the posts of various facebook pages.The format of using graph api is :
 
