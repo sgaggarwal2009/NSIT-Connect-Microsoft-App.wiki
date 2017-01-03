@@ -41,6 +41,9 @@ This api is used to fetch all the running and upcoming coding contests.
 https://www.hackerrank.com/calendar/feed.json
  
 No Specific Personal Information is Provided , If Users Feel Uncomfortable with any content they can mail us at sgaggarwal2009@gmail.com , Actions will be taken as soon as Possible.
+For Further Information Refer To [NSIT Connect](https://github.com/Swati4star/NSIT-Connect)
+Google Play Link
+<a href="https://play.google.com/store/apps/details?id=nsit.app.com.nsitapp"><img alt="Get it on Google Play" src="https://play.google.com/intl/en_us/badges/images/generic/en-play-badge.png" height=50px/></a> 
 
 
 
