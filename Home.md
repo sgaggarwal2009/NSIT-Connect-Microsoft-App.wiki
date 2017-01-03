@@ -7,13 +7,43 @@ NSIT Connect app repository aims to develop an android application for the stude
 + **[Getting Started](#getting-started)**
 + **[Privacy Policy](#privacy-policy)**
 + **[Features](#features)**
-+ **[APIs Used](#api-used)**
 
 ## Getting Started
 
 This repository is developed on Visual Studio Community 2015.
 
 ## Privacy Policy
+Our privacy policy will help you understand what information we use in NSIT Connect and what choices you have.
+
+When we talk about “NSIT Connect,” “we,” “our,” or “us” in this policy, we are referring to Netaji Subhas Institute of Technology, the College which provides the Services. When we talk about the “Services” in this policy, we are referring to our online workplace productivity tools and platform. Our Services are currently available for use via a web browser or applications specific to your desktop or mobile device .
+
+### 1. Official Facebook Page Of NSIT Connect
+The Facebook graph API (<https://developers.facebook.com/docs/graph-api/using-graph-api/v2.4>) is used to fetch the posts of various Facebook pages.The format of using graph API is :https://graph.facebook.com/_page_id_/feed?access_token=_access_token_
+In home page, the posts are fetched from NSITOnline facebook page(<https://www.facebook.com/nsitonline>) with page id : 109315262061
+In a similar way, the posts are fetched from other facebook pages of various societies for "My Feed" Section.
+These two sections provide information regarding College Notifications. 
+
+### 2.College Video 
+This API is used to fetch all the YouTube videos of the channel : Junoon - The Photography Club Of NSIT
+https://www.googleapis.com/youtube/v3/playlistItems?part=snippet&playlistId=_play_id_&key=_key_
+These Videos are Carefully selected by the official Photography Club Of NSIT and doesn't contain any immoral content.
+
+### 3.Professor Contacts
+List of professors along with their departments and contact details as given on the official Website Of [NSIT](http://www.nsit.ac.in/division/ece/faculty/).
+
+
+### 4. Locations (Google Maps API)
+This API is used to get the locations of all the landmarks of college, hangout places near the college and to get the driving and walking time from user's current location to the destination.
+<https://developers.google.com/maps/documentation/android/>
+ 
+No Specific Personal Information is Provided , If Users Feel Uncomfortable with any content they can mail us at sgaggarwal2009@gmail.com , Actions will be taken as soon as Possible.
+
+
+### 5.HackerRank api
+This api is used to fetch all the running and upcoming coding contests.
+https://www.hackerrank.com/calendar/feed.json
+
+
 
 
 
@@ -22,41 +52,6 @@ This repository is developed on Visual Studio Community 2015.
 The app provides following features -
 * Home Page :  includes important college related announcements.
 * My Feed : includes various updates, posts, and announcements of the college societies.
-* Calendar : includes a timetable, list of dates attended and missed off a particular lecture,and current attendance status of every lecture.
 * Video : Videos of various college events and fests.
 * Professors : list of professors along with their departments and contact details
 * Locations : contains various landmarks of colleges, and show their locations on the map and compute estimated time to reach to those places.
-
-
-## APIs Used 
-### Facebook graph api
-The facebook graph api (<https://developers.facebook.com/docs/graph-api/using-graph-api/v2.4>) is used to fetch the posts of various facebook pages.The format of using graph api is :
-
-    https://graph.facebook.com/_page_id_/feed?access_token=_access_token_
-
-In home page, the posts are fetched from NSITOnline facebook page(<https://www.facebook.com/nsitonline>) with page id : 109315262061
-In a similar way, the posts are fetched from other facebook pages of various societies for "My Feed" Section
-
-
-### HackerRank api
-This api is used to fetch all the running and upcoming coding contests.
-
-    https://www.hackerrank.com/calendar/feed.json
-
-
-### Google Places api
-This api is used to fetch all the nearby hangout places within a given radius.
-
-    https://maps.googleapis.com/maps/api/place/nearbysearch/json?location=_cur_lat,_cur_lon_&radius=_rad&types=_type_&key=_api_key_
-
-
-
-### YouTube Player api
-This api is used to fetch all the YouTube videos of the channel : Junoon - The Photography Club Of NSIT
-
-    https://www.googleapis.com/youtube/v3/playlistItems?part=snippet&playlistId=_play_id_&key=_key_
-
-### Google Maps api
-This api is used to get the locations of all the landmarks of college, and to get the driving and walking time from user's current location to the destination.
-<https://developers.google.com/maps/documentation/android/>
-            
