@@ -44,7 +44,7 @@ No Specific Personal Information is Provided , If Users Feel Uncomfortable with 
 For Further Information Refer To [NSIT Connect](https://github.com/Swati4star/NSIT-Connect)
 
 <br> </br>
-Google Play Link 
+Google Play Link <br> </br>
 <a href="https://play.google.com/store/apps/details?id=nsit.app.com.nsitapp"><img alt="Get it on Google Play" src="https://play.google.com/intl/en_us/badges/images/generic/en-play-badge.png" height=50px/></a> 
 
 
