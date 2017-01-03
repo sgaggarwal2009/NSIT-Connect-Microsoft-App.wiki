@@ -1,12 +1,15 @@
 ### Welcome to NSIT CONNECT APP Wiki
 
-# NSIT APP
+# NSIT Connect APP
 
-NSIT app repository aims to develop an android application for the students of  NSIT(Netaji Subhas Institute ofTechnology) college. It provides students with important college related announcements, professors' directory, college landmarks, timetable etc.
+NSIT Connect app repository aims to develop an android application for the students of  NSIT(Netaji Subhas Institute ofTechnology) college. It provides students with important college related announcements, professors' directory, college landmarks, timetable etc.
 
 # Getting Started
 
-This repository is developed on Android Studio.
+This repository is developed on Visual Studio Community 2015.
+
+# Privacy Policy
+
 
 
 # Features
@@ -30,14 +33,6 @@ In home page, the posts are fetched from NSITOnline facebook page(<https://www.f
 In a similar way, the posts are fetched from other facebook pages of various societies for "My Feed" Section
 
 
-
-### Timetable API
-This API is used to fetch the timetable of required branch, semester, and section.
-
-    https://nsitonline.in/NSITconnect/tt2/api/get-data.php?branch=_branch_&semester=_sem_&section=_sec_
-
-This(<https://github.com/NSITonline/timetable-json-maker>) is the repository for above API.
-
 ### HackerRank api
 This api is used to fetch all the running and upcoming coding contests.
 
@@ -60,16 +55,3 @@ This api is used to fetch all the YouTube videos of the channel : Junoon - The P
 This api is used to get the locations of all the landmarks of college, and to get the driving and walking time from user's current location to the destination.
 <https://developers.google.com/maps/documentation/android/>
             
-
-# Dependencies
-https://github.com/lucasr/twoway-view/
-
-https://github.com/MikeOrtiz/TouchImageView
-
-https://github.com/nispok/snackbar
-
-https://developers.google.com/youtube/android/player
-
-https://developers.google.com/android/guides/setup
-
-http://square.github.io/picasso/
