@@ -35,15 +35,12 @@ List of professors along with their departments and contact details as given on 
 ### 4. Locations (Google Maps API)
 This API is used to get the locations of all the landmarks of college, hangout places near the college and to get the driving and walking time from user's current location to the destination.
 <https://developers.google.com/maps/documentation/android/>
- 
-No Specific Personal Information is Provided , If Users Feel Uncomfortable with any content they can mail us at sgaggarwal2009@gmail.com , Actions will be taken as soon as Possible.
-
 
 ### 5.HackerRank api
 This api is used to fetch all the running and upcoming coding contests.
 https://www.hackerrank.com/calendar/feed.json
-
-
+ 
+No Specific Personal Information is Provided , If Users Feel Uncomfortable with any content they can mail us at sgaggarwal2009@gmail.com , Actions will be taken as soon as Possible.
 
 
 
